@@ -48,6 +48,8 @@ MONTHS = {m: i for i, m in enumerate(
 
 
 def fetch(url):
+    import time
+    time.sleep(1.5)  # snällt mot arsenal.com
     r = subprocess.run(["curl", "-sfL", "--max-time", "40", "--retry", "2", "-A", UA, url],
                        capture_output=True, check=True)
     return r.stdout.decode("utf-8", "replace")
