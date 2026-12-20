@@ -30,6 +30,8 @@ MEDLEMSNIVA = "Red"                      # Red / Silver
 MEDLEM_SEDAN = dt.date(2026, 12, 20)     # för köpspärrar ("membership after ...")
 BORTAPOANG = 0                           # dina bortapoäng; höj när du får fler
 DAGAR_BAKAT = 150                        # hur gamla biljettsidor som läses
+# Tillfälliga testhändelser (tas bort efter testet): (start i svensk tid, rubrik)
+TESTHANDELSER = [(dt.datetime(2026, 12, 20, 22, 30), "🧪 Test: Arsenal-larm")]
 # -----------------------------------------------------------------------------------------
 
 UK = ZoneInfo("Europe/London")
@@ -318,6 +320,12 @@ def main():
         if note and state["notes"].get(m["slug"]) != note:
             new_notes.append(note)
             state["notes"][m["slug"]] = note
+
+    for i, (start, title) in enumerate(TESTHANDELSER):
+        st = start.replace(tzinfo=SE)
+        all_events.append({"key": f"test{i}:{st.isoformat()}", "start": st, "end": st + dt.timedelta(minutes=15),
+                           "title": title, "desc": "Testar att larmen når telefonen. Tas bort efter testet.",
+                           "url": "https://www.arsenal.com/tickets", "alarms": (0, -15)})
 
     if listing:
         STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
