@@ -31,7 +31,7 @@ MEDLEM_SEDAN = dt.date(2026, 12, 20)     # för köpspärrar ("membership after 
 BORTAPOANG = 0                           # dina bortapoäng; höj när du får fler
 DAGAR_BAKAT = 150                        # hur gamla biljettsidor som läses
 # Tillfälliga testhändelser (tas bort efter testet): (start i svensk tid, rubrik)
-TESTHANDELSER = [(dt.datetime(2026, 12, 20, 22, 30), "🧪 Test: Arsenal-larm")]
+TESTHANDELSER = []
 # -----------------------------------------------------------------------------------------
 
 UK = ZoneInfo("Europe/London")
