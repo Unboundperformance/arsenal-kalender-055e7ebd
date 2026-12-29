@@ -7,4 +7,126 @@ X-WR-CALNAME:Arsenal biljetter
 X-WR-TIMEZONE:Europe/Stockholm
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:bdb1fa60001eb8770926@arsenal-biljetter
+DTSTAMP:20261109T120000Z
+DTSTART:20270108T120000Z
+DTEND:20270108T123000Z
+SUMMARY:🎟 Lottning öppnar: Arsenal v Fulham
+DESCRIPTION:Anmäl dig i lottningen (upp till 4 medlemmar i en grupp\, alla i ditt Network). Det spelar ingen roll när under fönstret du anmäler dig. Kortet måste gå igenom.\nhttps://www.arsenal.com/ticket-information/ticket-information-arsenal-v-fulham-aJCbf0x7gg3Z
+URL:https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-fulham-aJCbf0x7gg3Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎟 Lottning öppnar: Arsenal v Fulham
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎟 Lottning öppnar: Arsenal v Fulham
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎟 Lottning öppnar: Arsenal v Fulham
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:89d6b3ddb0fe3766fc0d@arsenal-biljetter
+DTSTAMP:20261112T090000Z
+DTSTART:20270111T090000Z
+DTEND:20270111T093000Z
+SUMMARY:⏰ Sista chansen\, lottningen stänger om 3 h: Arsenal v Fulham
+DESCRIPTION:Stänger 11/1 13:00 svensk tid.\nhttps://www.arsenal.com/ticket-information/ticket-information-arsenal-v-fulham-aJCbf0x7gg3Z
+URL:https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-fulham-aJCbf0x7gg3Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏰ Sista chansen\, lottningen stänger om 3 h: Arsenal v Fulham
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8a49e32a59fa43295963@arsenal-biljetter
+DTSTAMP:20261120T100000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T103000Z
+SUMMARY:📬 Lottningsresultat (Red\, ungefär): Arsenal v Fulham
+DESCRIPTION:Kolla Ballot Activity: https://mytickets.arsenal.com/ballot-activity\nVann du inte öppnar Ticket Exchange för dig nu.
+URL:https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-fulham-aJCbf0x7gg3Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📬 Lottningsresultat (Red\, ungefär): Arsenal v Fulham
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5ce04095f16f82f8b10e@arsenal-biljetter
+DTSTAMP:20261120T120000Z
+DTSTART:20270119T120000Z
+DTEND:20270119T123000Z
+SUMMARY:🔁 Ticket Exchange öppen (om du inte vann): Arsenal v Fulham
+DESCRIPTION:Andrahandsbiljetter släpps löpande när säsongskortsinnehavare inte kan gå. Kolla ofta.\nhttps://www.eticketing.co.uk/arsenal/Events
+URL:https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-fulham-aJCbf0x7gg3Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔁 Ticket Exchange öppen (om du inte vann): Arsenal v Fulham
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:44c5b0e2710c9e5ac70b@arsenal-biljetter
+DTSTAMP:20261215T123000Z
+DTSTART:20270213T123000Z
+DTEND:20270213T124500Z
+SUMMARY:🔁 Kolla Ticket Exchange (en vecka kvar): Arsenal v Fulham
+DESCRIPTION:Stänger 3 h före avspark (20/2 10:30 svensk tid).\nhttps://www.eticketing.co.uk/arsenal/Events
+URL:https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-fulham-aJCbf0x7gg3Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔁 Kolla Ticket Exchange (en vecka kvar): Arsenal v Fulham
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7c3a1d561de876940e92@arsenal-biljetter
+DTSTAMP:20261219T123000Z
+DTSTART:20270217T123000Z
+DTEND:20270217T124500Z
+SUMMARY:🔁 Kolla Ticket Exchange (3 dagar kvar): Arsenal v Fulham
+DESCRIPTION:Stänger 3 h före avspark (20/2 10:30 svensk tid).\nhttps://www.eticketing.co.uk/arsenal/Events
+URL:https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-fulham-aJCbf0x7gg3Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔁 Kolla Ticket Exchange (3 dagar kvar): Arsenal v Fulham
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c61ac529de5aeecf7fd@arsenal-biljetter
+DTSTAMP:20261221T123000Z
+DTSTART:20270219T123000Z
+DTEND:20270219T124500Z
+SUMMARY:🔁 Kolla Ticket Exchange (dagen före): Arsenal v Fulham
+DESCRIPTION:Stänger 3 h före avspark (20/2 10:30 svensk tid).\nhttps://www.eticketing.co.uk/arsenal/Events
+URL:https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-fulham-aJCbf0x7gg3Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔁 Kolla Ticket Exchange (dagen före): Arsenal v Fulham
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4ff1ec8eea9a3460defa@arsenal-biljetter
+DTSTAMP:20261222T043000Z
+DTSTART:20270220T043000Z
+DTEND:20270220T044500Z
+SUMMARY:🔁 Kolla Ticket Exchange (matchdagen): Arsenal v Fulham
+DESCRIPTION:Stänger 3 h före avspark (20/2 10:30 svensk tid).\nhttps://www.eticketing.co.uk/arsenal/Events
+URL:https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-fulham-aJCbf0x7gg3Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔁 Kolla Ticket Exchange (matchdagen): Arsenal v Fulham
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
